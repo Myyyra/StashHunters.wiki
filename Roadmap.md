@@ -1,4 +1,4 @@
-## Here is our Roadmap towards an awesome game! (will be updated in English)
+## Here is our Roadmap towards StashHunters! (will be updated in English)
 
 ### MVP: 
 
