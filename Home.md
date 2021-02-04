@@ -1,3 +1,3 @@
 Welcome to the StashHunters wiki!
 
-[Roadmap:](https://github.com/Myyyra/StashHunters/wiki/Roadmap)
+Check out our [Roadmap](https://github.com/Myyyra/StashHunters/wiki/Roadmap)
