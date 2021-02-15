@@ -1,4 +1,70 @@
-## Here is our Roadmap towards StashHunters! (will be updated in English)
+## Here is our Roadmap towards StashHunters! (in Finnish below)
+
+### MVP:
+
+* Stasher can add a location of a new stash to the map in the application. The stash must have a name and a description. The stasher must be at the location of the stash to create the stash.
+* Hunter can find a stash. The app will be able to confirm that the hunter has found the stash.
+* All created stashes are visible on the map. Stashes found by the player can be told apart from the stashes the player has not yet found.
+* Hunter can choose a specific stash to hunt. Nearby stashes are still visible on the map, but the stash the hunter has chosen to hunt will stand out.
+* Stasher can delete the stashes they have created. The deleted stash will not be removed from the statistics of other players.
+* Players can create a user account to StashHunters app. Players can see the stashes they have created and found in their profile.
+* The stashes must be located at a minimum distance of 30 meters (32.8 yards) apart.
+
+### Release 1.0: Images and ratings
+
+* It is possible for the stasher to take pictures on their mobile device via the app and attach them to the stash they have created. The image will be shown to the hunter once they have found the stash.
+* Hunter can rate/recommend the stash once they have found it (thumbs up, rating between 1 to 5?)
+* Hunter can report a stash to admins in the app.
+* Hunter can see the ratings of stashes by clicking them on the map.
+
+### Release 2.0: Better image features, stash areas in the shape of a circle
+
+* The stasher can narrow down a certain portion of the stash image as a clue to the hunters when creating the stash.
+* When the stasher creates a new stash, the app will create a round stash area of 100 meters (109.4 yards) around the stash. The stash can be located anywhere within the stash area. 
+* The map will replace the exact locations of the stashes with the stash areas. The hunter can now choose an area to hunt. By clicking the stash area, the hunter will be able to see the image set as a clue to the stash.
+
+### Release 3.0: Clues, attributes, player guidance
+
+Hunter can request more clues from the app:
+* Point the hunter to the right direction?
+* Show a bigger portion of the image of the stash
+* Give a distance in meters / yards?
+
+Stasher can add a type and some attributes to their stash, which can act as clues to the hunters:
+* Type of the stash: statue, landmark, scenery, attraction, object, building etc.
+* Attributes: indoors, outdoors, accessible location etc.
+
+### Release 4.0: communication between players, filters
+
+* There is a comment thread in each stash, where players can leave messages for each other.
+* Stasher can moderate the comments in their stash by hiding or removing messages of other players.
+* Hunters can rate comments in the comment thread of a stash they found.
+* Hunters can filter stashes on the map based on ratings, attributes, or stash type.
+* Hunters can choose if other stashes are visible on the map when they are hunting for a specific stash.
+
+### Release 5.0: stash editing and difficulty
+
+* Stashers can edit the features of their stash (e.g. change the name, change the stash image etc.)
+* Stashers can decide how large the stash area is for their stash according to the difficulty.
+* Stashers can create stash areas in other shapes than just circles (e.g. squares, stars etc.)
+* Stashers can draw the desired stash area on the map without a predefined shape.
+* Stashers can schedule their stash so that it is available only for a certain time period (e.g. from June to September)
+* Hunters can filter stashes on the map based on difficulty.
+
+### Release 6.0: competition between players
+
+* Scoring (when a stash is found, it yields a certain, predefined score for the hunter)
+* Trophies and collections
+* Leader Boards
+
+### Release 7.0: Image recognition
+
+Hunters have to take a picture of the stash when they think they have found it. The picture is compared with the image of the stash provided by the stasher. If the images match, hunter gets the score for finding the stash.
+
+
+
+
+## Roadmap suomeksi
 
 ### MVP: 
 
