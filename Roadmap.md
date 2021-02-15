@@ -61,7 +61,7 @@ Stasher can add a type and some attributes to their stash, which can act as clue
 
 Hunters have to take a picture of the stash when they think they have found it. The picture is compared with the image of the stash provided by the stasher. If the images match, hunter gets the score for finding the stash.
 
-
+<br/><br/>
 
 
 ## Roadmap suomeksi
