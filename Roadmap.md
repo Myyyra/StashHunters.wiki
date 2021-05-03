@@ -10,18 +10,19 @@
 * Players can create a user account to StashHunters app. Players can see the stashes they have created and found in their profile.
 * The stashes must be located at a minimum distance of 30 meters (32.8 yards) apart.
 
-### Release 1.0: Images and ratings
+### Release 1.0: Images and stash areas in the shape of a circle
 
-* It is possible for the stasher to take pictures on their mobile device via the app and attach them to the stash they have created. The image will be shown to the hunter once they have found the stash.
+* It is possible for the stasher to take pictures on their mobile device via the app and attach them to the stash they have created.
+* When the stasher creates a new stash, the app will create a round stash area of 100 meters (109.4 yards) around the stash. The stash can be located anywhere within the stash area. 
+* The map will replace the exact locations of the stashes with the stash areas. The hunter can now choose an area to hunt. By clicking the stash area, the hunter will be able to see the image set as a clue to the stash.
+
+### Release 2.0: Better image features and ratings
+
+* The stasher can narrow down a certain portion of the stash image as a clue to the hunters when creating the stash.
 * Hunter can rate/recommend the stash once they have found it (thumbs up, rating between 1 to 5?)
 * Hunter can report a stash to admins in the app.
 * Hunter can see the ratings of stashes by clicking them on the map.
 
-### Release 2.0: Better image features, stash areas in the shape of a circle
-
-* The stasher can narrow down a certain portion of the stash image as a clue to the hunters when creating the stash.
-* When the stasher creates a new stash, the app will create a round stash area of 100 meters (109.4 yards) around the stash. The stash can be located anywhere within the stash area. 
-* The map will replace the exact locations of the stashes with the stash areas. The hunter can now choose an area to hunt. By clicking the stash area, the hunter will be able to see the image set as a clue to the stash.
 
 ### Release 3.0: Clues, attributes, player guidance
 
