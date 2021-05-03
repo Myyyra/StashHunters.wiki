@@ -10,13 +10,14 @@
 * Players can create a user account to StashHunters app. Players can see the stashes they have created and found in their profile.
 * The stashes must be located at a minimum distance of 30 meters (32.8 yards) apart.
 
-### Release 1.0: Images and stash areas in the shape of a circle
+### Release 1.0: Images, stash areas in the shape of a circle, and basic editing
 
 * It is possible for the stasher to take pictures on their mobile device via the app and attach them to the stash they have created.
-* When the stasher creates a new stash, the app will create a round stash area of 100 meters (109.4 yards) around the stash. The stash can be located anywhere within the stash area. 
+* When the stasher creates a new stash, the app will create a round stash area with a diameter of 100 meters (109.4 yards) around the stash. The stash can be located anywhere within the stash area. 
 * The map will replace the exact locations of the stashes with the stash areas. The hunter can now choose an area to hunt. By clicking the stash area, the hunter will be able to see the image set as a clue to the stash.
+* Stashers can edit the basic features of their stash (change the name and the description of the stash).
 
-### Release 2.0: Better image features and ratings
+### Release 2.0: Further image features and ratings
 
 * The stasher can narrow down a certain portion of the stash image as a clue to the hunters when creating the stash.
 * Hunter can rate/recommend the stash once they have found it (thumbs up, rating between 1 to 5?)
@@ -43,9 +44,9 @@ Stasher can add a type and some attributes to their stash, which can act as clue
 * Hunters can filter stashes on the map based on ratings, attributes, or stash type.
 * Hunters can choose if other stashes are visible on the map when they are hunting for a specific stash.
 
-### Release 5.0: stash editing and difficulty
+### Release 5.0: further stash editing and difficulty
 
-* Stashers can edit the features of their stash (e.g. change the name, change the stash image etc.)
+* Stashers can edit or change the picture of their stash
 * Stashers can decide how large the stash area is for their stash according to the difficulty.
 * Stashers can create stash areas in other shapes than just circles (e.g. squares, stars etc.)
 * Stashers can draw the desired stash area on the map without a predefined shape.
