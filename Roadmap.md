@@ -78,18 +78,21 @@ Hunters have to take a picture of the stash when they think they have found it. 
 * Sovelluksessa on käyttäjäprofiilit, joihin kirjataan piilottajan tekemät piilot ja etsijän löytämät piilot. 
 * Piilojen täytyy olla vähintään 30 metrin etäisyydellä toisistaan. Sovellus valvoo, ettei pisteitä aseteta liian lähekkäin. 
 
-### Versio 1.0: kuva ja arvostelut 
 
-* Piilottaja voi ottaa puhelimellaan kuvan sovelluksessa. Piilottaja saa siten liitettyä piiloonsa kuvan. Kuva näytetään, kun etsijä on piilon koordinaateissa eli löytänyt piilon.
+### Versio 1.0: kuvat, ympyränmalliset piiloalueet ja piilon editointi
+
+* Piilottaja voi ottaa puhelimellaan kuvan sovelluksessa. Piilottaja saa siten liitettyä piiloonsa vihjekuvan.
+* Kun piilottaja tekee piilon (asettaa pisteen kartalle), sovellus ”asettaa” pisteen ympärille ympyränmuotoisen alueen siten, että piilopiste voi olla missä tahansa ympyrän sisällä. Ympyrän halkaisija on tässä vaiheessa vakio: 100 m. 
+* Kartassa ei enää näy piilojen pisteitä vaan piiloalueita. Etsijä lukittautuu alueeseen. Kun etsijä klikkaa piiloaluetta, hän voi katsoa etsijän jättämän vihjekuvan. 
+* Piilottaja voi muokata tekemäänsä piiloa, kuten keksiä jännemmän nimen tai muokata piilon kuvaustekstiä. 
+
+### Versio 2.0: kuvan lisäominaisuudet ja arvostelut 
+
+* Kun piilottaja tekee piilon ja ottaa kyseisestä piilokohteesta kuvan, hän valitsee siitä kuvasta vihjeosan, joka näkyy etsijöille vinkkinä. 
 * Etsijä voi antaa arvostelun (peukku ylös/alas? tähtiä 1-5?) piilosta sen jälkeen, kun hän on löytänyt piilon. 
 * Etsijä voi ilmiantaa piilon ylläpidolle. 
 * Kun pelaaja klikkaa karttanäkymässä piilon pistettä, hän näkee piilon arvostelut. 
 
-### Versio 2.0: fiksummat kuvat, ympyränmalliset piiloalueet 
-
-* Kun piilottaja tekee piilon ja ottaa kyseisestä piilokohteesta kuvan, hän valitsee siitä kuvasta vihjeosan, joka näkyy etsijöille vinkkinä. 
-* Kun piilottaja tekee piilon (asettaa pisteen kartalle), sovellus ”asettaa” pisteen ympärille ympyränmuotoisen alueen siten, että piilopiste voi olla missä tahansa ympyrän sisällä. Ympyrän halkaisija on tässä vaiheessa vakio: 100 m. 
-* Kartassa ei enää näy piilojen pisteitä vaan piiloalueita. Etsijä lukittautuu alueeseen. Kun etsijä klikkaa piiloaluetta, hän voi katsoa etsijän jättämän vihjekuvan. 
 
 ### Versio 3.0: vihjeet, tunnisteet, pelaajan ohjaus 
 
@@ -119,8 +122,7 @@ Piiloon voi liittää tunnisteita, jotka voivat toimia sekä vihjeenä että tie
 * Sovelluksessa voisi olla määritelty ennalta mahdollisuudet, esim. tosi helppo= 100 m halkaisija piiloympyrällä, helppo=150 m, keskitaso=200 m, vaikea= 300 m, tosi vaikea=500 m tms.   
 * Piilottaja voi valita muita muotoja piiloalueiksi, esim. neliön, tähden tms. 
 * Piilottaja voi vapaasti piirtää piiloalueen kartalle. 
-* Etsijä voi suodattaa piiloja myös vaikeustason mukaan
-* Piilottaja voi muokata tekemäänsä piiloa, kuten keksiä jännemmän nimen tai ottaa paremman kuvan. 
+* Etsijä voi suodattaa piiloja myös vaikeustason mukaan.
 * Piilottaja voi tehdä ajastetun piilon eli sellaisen, joka on olemassa vain tietyn ajan, esimerkiksi kesäkuusta syyskuuhun. 
 
 ### Versio 6.0: kilpailu pelaajien välillä 
