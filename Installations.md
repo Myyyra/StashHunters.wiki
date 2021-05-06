@@ -4,7 +4,9 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 
 2. You don't need Google Analytics for your project (unchoose with slider) and you can add them later if you change your mind.
 
-3. After creating your project, add an app to your project. StashHunters is made with React Native, so choose a Web app (instead of Android or iOS). (KUVA1) 
+3. After creating your project, add an app to your project. StashHunters is made with React Native, so choose a Web app (instead of Android or iOS). 
+
+![Instructions for creating a project in Firebase.](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/firebase_instr_1.png) 
 
 4. Register you app. You don't need Firebase hosting.
 
