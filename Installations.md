@@ -1,4 +1,5 @@
-To get started, you should create a Firebase Realtime Database (https://firebase.google.com/). Log in and choose "Go to the console" and start a new project:
+To get started, you should create a Firebase Realtime Database (https://firebase.google.com/) and then activate the Storage for saving images. Log in and choose "Go to the console" and start a new project:
+
 1. Give your project a name.
 
 2. You don't need Google Analytics for your project (unchoose with slider) and you can add them later if you change your mind.
