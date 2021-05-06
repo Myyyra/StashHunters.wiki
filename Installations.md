@@ -1,11 +1,18 @@
 To get started, you should create a Firebase Realtime Database (https://firebase.google.com/). Log in and choose "Go to the console" and start a new project:
-1.) Give your project a name
-2.) You don't need Google Analytics for your project (unchoose with slider) and you can add them later if you change your mind.
-3.) After creating your project, add an app to your project. StashHunters is made with React Native, so choose a Web app (instead of Android or iOS). (KUVA 1)
-4.) Register you app. You don't need Firebase hosting.
-5.) Next you get your Firebase config information that you will need. You should keep this information secret and not publish them in public repository. We used them as environmental variables and put the ".env"- file. Rememner to add the .env- file to gitignore-file! More info about this later in the instructions. (KUVA2) You can find the config information in the project settings anytime you want.
-6.) Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information.
-7.) Now, your Firebase is set up!
+1. Give your project a name.
+
+2. You don't need Google Analytics for your project (unchoose with slider) and you can add them later if you change your mind.
+
+3. After creating your project, add an app to your project. StashHunters is made with React Native, so choose a Web app (instead of Android or iOS). (KUVA1) 
+
+4. Register you app. You don't need Firebase hosting.
+
+5. Next you get your Firebase config information that you will need. You should keep this information secret and not publish them in public repository. We used them as environmental variables and put the ".env"- file. Rememner to add the .env- file to gitignore-file! More info about this later in the instructions. (KUVA2) You can find the config information in the project settings anytime you want.
+
+
+6. Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information.
+
+7. Now, your Firebase is set up!
 
 Next:
 8.) Fork the project to your computer.
