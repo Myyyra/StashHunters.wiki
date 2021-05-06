@@ -8,7 +8,7 @@
 * Hunter can choose a specific stash to hunt. Nearby stashes are still visible on the map, but the stash the hunter has chosen to hunt will stand out.
 * Stasher can delete the stashes they have created. The deleted stash will not be removed from the statistics of other players.
 * Players can create a user account to StashHunters app. Players can see the stashes they have created and found in their profile.
-* The stashes must be located at a minimum distance of 100 meters (109.2 yards) apart.
+* The stashes must be located at a minimum distance of 100 meters (109.4 yards) apart.
 
 ### Release 1.0: Images, stash areas in the shape of a circle, and basic editing
 
