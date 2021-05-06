@@ -28,7 +28,8 @@ DATABASE_URL="YOUR_URL_HERE"
 PROJECT_ID="YOUR_ID_HERE"
 STORAGE_BUCKET="YOUR_BUCKET_HERE"
 MESSAGE_SENDER_ID="YOUR_MESSAGER_SENDER_ID_HERE"
-APP_ID="YOUR_APP_ID_HERE"´´´
+APP_ID="YOUR_APP_ID_HERE"
+```
 
 11.  Now, your version of StashHunters- app should have a connection to your database and storage.
 Happy coding! :)
