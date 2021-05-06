@@ -17,7 +17,7 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 
 6. Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information.
 
-7. Now, your Firebase is set up!
+7. Now, your Firebase is set up! Remember to adjust database and storage safety rules according to your needs. Check official documentation: https://firebase.google.com/docs/database/security
 
 Next:
 
