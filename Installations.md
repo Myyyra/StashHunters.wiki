@@ -15,7 +15,7 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 ![Example of Firebase config information.](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/firebase_instr_2.png)
 
 
-6. Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information.
+6. Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information. Activate Authentication as well and choose method(s), for example, enabling "Email/Password".
 
 7. Now, your Firebase is set up! Remember to adjust database and storage safety rules according to your needs. Check official documentation: https://firebase.google.com/docs/database/security
 
