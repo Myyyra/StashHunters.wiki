@@ -15,8 +15,11 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 7. Now, your Firebase is set up!
 
 Next:
+
 8.  Fork the project to your computer.
+
 9.  Install project dependencies with 'yarn install'.
+
 10. Create .env- file to the App/- root. It should have this information:
 
 API_KEY="YOUR_API_KEY_HERE"
