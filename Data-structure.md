@@ -1,4 +1,4 @@
-`{
+{
     "stashes": {
         "id": {
             "title": "Statue of Aleksis Kivi",
@@ -34,4 +34,4 @@
             }
         }
     }
-}`
+}
