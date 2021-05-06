@@ -22,7 +22,7 @@ Next:
 
 10. Create .env- file to the App/- root. It should have this information:
 
-´´´API_KEY="YOUR_API_KEY_HERE"
+```API_KEY="YOUR_API_KEY_HERE"
 AUTH_DOMAIN="YOUR_AUTH_DOMAIN_HERE"
 DATABASE_URL="YOUR_URL_HERE"
 PROJECT_ID="YOUR_ID_HERE"
