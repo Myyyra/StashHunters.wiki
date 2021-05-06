@@ -10,7 +10,9 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 
 4. Register you app. You don't need Firebase hosting.
 
-5. Next you get your Firebase config information that you will need. You should keep this information secret and not publish them in public repository. We used them as environmental variables and put the ".env"- file. Rememner to add the .env- file to gitignore-file! More info about this later in the instructions. (KUVA2) You can find the config information in the project settings anytime you want.
+5. Next you get your Firebase config information that you will need. You should keep this information secret and not publish them in public repository. We used them as environmental variables and put the ".env"- file. Rememner to add the .env- file to gitignore-file! More info about this later in the instructions. You can find the config information in the project settings anytime you want.
+
+![Example of Firebase config information.](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/firebase_instr_2.png)
 
 
 6. Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information.
