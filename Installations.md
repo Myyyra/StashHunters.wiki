@@ -8,7 +8,7 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 
 ![Instructions for creating a project in Firebase.](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/firebase_instr_1.png) 
 
-4. Register you app. You don't need Firebase hosting.
+4. Register your app. You don't need Firebase hosting.
 
 5. Next you get your Firebase config information that you will need. You should keep this information secret and not publish them in public repository. We used them as environmental variables and put the ".env"- file. Rememner to add the .env- file to gitignore-file! More info about this later in the instructions. You can find the config information in the project settings anytime you want.
 
