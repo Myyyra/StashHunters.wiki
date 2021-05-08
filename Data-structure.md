@@ -1,6 +1,4 @@
-### Data structure in StashHunters' database
-
-We decided to use Firebase Realtime Database to store the data of stashes and users. Realtime database is a cloud-hosted NoSQL database. Data is stored as JSON and synchronized in realtime to every connected client, so you will automatically receive updates with the newest data.
+We decided to use Firebase Realtime Database to store the data of stashes and users. Realtime database is a cloud-hosted NoSQL database. Data is stored as JSON and synchronized in realtime to every connected client, so you will automatically receive updates with the newest data. Check Firebase's own documentation of the Realtime database for further information: https://firebase.google.com/docs/database.
 
 
 #### An example of the data structure:
@@ -12,7 +10,7 @@ We decided to use Firebase Realtime Database to store the data of stashes and us
             "description": "This statue was designed by Wäinö Aaltonen in 1938.",
             "latitude": "60.1018051",
             "longitude": "24.5638081",
-            "owner": "Simeon",
+            "owner": "SimeoN",
             "key": "<stash_id>",
             "photoURL": "<storage_location_in_database>",
             "created": "Mon May 03 2021 17:26:45 GMT+0300 (EEST)",
@@ -23,7 +21,7 @@ We decided to use Firebase Realtime Database to store the data of stashes and us
     },
     "users": {
         "uid": {
-            "username": "Simeon",
+            "username": "SimeoN",
             "foundStashes": {
                 "id": {
                     "title": "Kiasma",
