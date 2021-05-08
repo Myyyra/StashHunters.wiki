@@ -1,4 +1,4 @@
-If you feel inspired by this project and wish to contribute, here's how to do it:
+#### If you feel inspired by this project and wish to contribute, here's how to do it:
 
 1. Follow the Installations page's steps
 2. Create your Feature Branch (git checkout -b YourFeature)
