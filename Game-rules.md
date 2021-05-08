@@ -8,7 +8,7 @@ Will be updated in English soon :)
 * Kaikki pelaajat voivat etsiä piiloja, jos suostuvat jakamaan mobiililaitteensa sijaintitiedot. 
 * Piilottajan on annettava sovellukselle lupa käyttää laitteen kameraa. 
 * Vain kirjautuneet etsijä- pelaajat voivat tallentaa löytämiään piiloja.
-* Piilottaja ei voi etsiä omia piilojaan. 
+* Piilottaja ei voi etsiä omia piilojaan (HUOM! Testausvaiheessa piilottaja voi etsiä omia piilojaan, mutta tämä ominaisuus poistetaan lähiaikoina).
 * Piilon täytyy olla vähintään 100 metrin päässä toisesta piilosta. 
 * Piilotettava kohde saa olla vain julkisissa, maksuttomissa ja kuvauksen sallivissa paikoissa. 
 * Piilotettavan kohteen täytyy olla pysyvä kohde tai asia (esim. rakennus, patsas, näköalakohde, nähtävyys tms.)
