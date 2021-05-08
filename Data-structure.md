@@ -25,7 +25,7 @@ More text here
                     "description": "The museum of modern art",
                     "latitude": "60.132458",
                     "longitude": "24.596544",
-                    "owner": "Simeon",
+                    "owner": "Hunter123",
                     "key": "<stash_id>",
                     "photoURL": "<storage_location_in_database>",
                     "created": "Tue May 04 2021 12:12:40 GMT+0300 (EEST)",
