@@ -7,7 +7,7 @@
 * Stasher (player who creates a new stash) must give the game a permission to access their mobile device’s camera.
 * Only authenticated hunters (players that try to find a stash), have their found stashes saved to their profile.
 * Stasher cannot find their own hidden stashes. (N.B.! For testing purposes, this rule is not enforced currently but will be soon.)
-* Every stash must be at least 100 meters apart from other stashes.
+* Every stash must be at least 100 (328 feet) meters apart from other stashes.
 * A stash must be in places that are public, free to access and where photography is allowed. 
 * The stash target must be stationary (e.g. building, statue, scenery, attraction).
 * A stasher must explicitly give the stash a title, a description (or a hint) and an image.
