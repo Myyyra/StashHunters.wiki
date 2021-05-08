@@ -4,17 +4,22 @@ We decided to use Firebase Realtime Database to store the data of stashes and us
 
 The created stashes naturally need to be stored in the database. Stashes need several attributes so that the map and the statistics will operate correctly. We also need to store data of the created user accounts. Firebase Authentication will store automatically all the data required for user authentication, but in order to keep score of the hidden and found stashes, we also need to store some user information to the database. From the table below you can see all the attributes needed for stashes and users.
 
+#### Stashes:
+
 | Key | Value description and purpose |
 | --- | --- |
-| title |  |
-| description |  |
-| latitude and longitude |  |
-| owner |  |
-| key |  |
-| photoURL |  |
-| created  |
-| disabled |  |
-| circleLat and circleLong |  |
+| title | The name of the stash. With distinctive titles the stashes will be easier to tell apart on the map and in list views. |
+| description | Textfield where the stasher can give a short description or a background story about the stash, or some additional hints for finding the stash. |
+| latitude and longitude | Coordinates consist of latitudes and longitudes, so both items are needed to utilize functions that require location. |
+| owner | Username of the authenticated player who created the stash. Can be used for different statistics. |
+| key | The unique value to identify the stashes. |
+| photoURL | The address where the stash image is saved in the Firebase storage. |
+| created  | Date and timestamp when the stash was saved to the database. Can be used for different statistics. |
+| disabled | Boolean value to indicate if the stash is visible on the map or not. Only the owner of the stash can change this value on the stash card. |
+| circleLat and circleLong | Coordinates so that the search area can be randomly generated to the map. |
+
+
+#### Users:
 
 
 #### An example of the data structure:
