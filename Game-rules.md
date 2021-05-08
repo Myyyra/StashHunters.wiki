@@ -15,12 +15,12 @@
   
 ### These rules will be applied when more features are added to the game:
 
-* Only authenticated hunter player can give comments to the found stash’ discussion thread and give a review. All hunter players are allowed to see the discussion thread. It is not allowed to reveal too much about the stash’ location or characteristics. Idea: Stasher can moderate the discussion threads of their own stashes freely, e.g. mark a comment as a spoiler.
+* Only authenticated player can give comments to the found stash’s discussion thread and give a review. All players are allowed to see the discussion thread. It is not allowed to reveal too much about the stash’s location or characteristics. Idea: Stasher can moderate the discussion threads of their own stashes freely, e.g. mark a comment as a spoiler.
 * If a certain (undecided) number of players give a stash poor reviews, the stash will be automatically deleted.
-* Authenticated hunter player will get points from finding a stash. Player can get rewards from certain achievements, e.g. from their first found stash or from ten created stashes. A stasher can get points if their stash gets enough good reviews.
-* In addition to a title, a description and an image, a stasher must also give the stash an estimated difficulty level and attributes/tags. Stash’ difficulty level can be increased by cropping the image so that only a small portion of the image is shown to the hunters.
+* Authenticated player will get points from finding a stash. Player can get rewards from certain achievements, e.g. from their first found stash or from ten created stashes. A stasher can get points if their stash gets enough good reviews.
+* In addition to a title, a description, and an image, a stasher must also give the stash an estimated difficulty level and attributes/tags. The difficulty level can be increased by cropping the image so that only a small portion of the image is shown to the hunters.
 * Hunter can get points from the same stash only once.
-* Players are not allowed to a screenshot from the map view. The reason is to prevent players from revealing their found stashes’ markers to other players.
+* Players are not allowed to take a screenshot from the map view. The reason is to prevent players from revealing their found stashes’ markers to other players.
 * The player agrees that their avatar and username are shown in the leaderboards.
 
 
