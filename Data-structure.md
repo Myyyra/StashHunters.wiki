@@ -21,6 +21,11 @@ The created stashes naturally need to be stored in the database. Stashes need se
 
 #### Users:
 
+| Key | Value description and purpose |
+| --- | --- |
+| username |  |
+| foundStashes |  |
+
 
 #### An example of the data structure:
 
