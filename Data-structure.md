@@ -13,13 +13,13 @@ The created stashes naturally need to be stored in the database. Stashes need se
 | latitude and longitude | Coordinates consist of latitudes and longitudes, so both items are needed to utilize functions that require location. |
 | owner | Username of the authenticated player who created the stash. Can be used for different statistics. |
 | key | The unique value to identify the stashes. |
-| photoURL | The address where the stash image is saved in the Firebase storage. |
+| photoURL | The address where the stash image is saved in the Firebase Storage. |
 | created  | Date and timestamp when the stash was saved to the database. Can be used for different statistics. |
 | disabled | Boolean value to indicate if the stash is visible on the map or not. Only the owner of the stash can change this value on the stash card. |
 | circleLat and circleLong | Coordinates so that the search area can be randomly generated to the map. |
 
 
-#### Users:
+#### Users (will be updated soon):
 
 | Key | Value description and purpose |
 | --- | --- |
@@ -27,7 +27,7 @@ The created stashes naturally need to be stored in the database. Stashes need se
 | foundStashes |  |
 
 
-#### An example of the data structure:
+#### An example of the data structure in the database:
 
 ```{
     "stashes": {
