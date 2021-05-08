@@ -13,7 +13,7 @@
 * A stasher must explicitly give the stash a title, a description (or a hint) and an image.
 * One email address can have only one username attached to it.
   
-#### These rules will be applied when more features are added to the game:
+### These rules will be applied when more features are added to the game:
 
 *Only authenticated hunter player can give comments to the found stash’ discussion thread and give a review. All hunter players are allowed to see the discussion thread. It is not allowed to reveal too much about the stash’ location or characteristics. Idea: Stasher can moderate the discussion threads of their own stashes freely, e.g. mark a comment as a spoiler.
 * If a certain (undecided) number of players give a stash poor reviews, the stash will be automatically deleted.
