@@ -10,18 +10,18 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 
 4. Register your app. You don't need Firebase hosting.
 
-5. Next you get your Firebase config information that you will need. You should keep this information secret and not publish them in public repository. We used them as environmental variables and put the ".env"- file. Rememner to add the .env- file to gitignore-file! More info about this later in the instructions. You can find the config information in the project settings anytime you want.
+5. Next you can get the Firebase config information that you will need. You should keep this information secret and not publish them in public repository. We used them as environmental variables and put the ".env"- file. Remember to add the .env- file to your gitignore-file! More info about this later in the instructions. You can find the config information in the project settings anytime you want.
 
 ![Example of Firebase config information.](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/firebase_instr_2.png)
 
 
-6. Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information. Activate Authentication as well and choose method(s), for example, enabling "Email/Password".
+6. Activate storage as well. Choose location where you want your storage to be. Storage "address" (STORAGE_BUCKET) is already in the Firebase config information. Activate Authentication as well and choose authentication method(s), for example, enabling "Email/Password".
 
-7. Now, your Firebase is set up! Remember to adjust database and storage safety rules according to your needs. Check official documentation: https://firebase.google.com/docs/database/security
+7. Now, your Firebase is set up! Remember to adjust the database and storage safety rules according to your needs. Check the official documentation: https://firebase.google.com/docs/database/security
 
 Next:
 
-8.  Fork the project to your computer.
+8.  Fork the StashHunters project to your computer.
 
 9.  Install project dependencies with 'yarn install'.
 
