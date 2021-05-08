@@ -1,4 +1,4 @@
-To get started, you should create a Firebase Realtime Database (https://firebase.google.com/) and then activate the Storage for saving images. Log in and choose "Go to the console" and start a new project:
+To get started, you should create a Firebase Realtime Database (https://firebase.google.com/) and then activate the Storage for saving images and Authentication. Log in and choose "Go to the console" and start a new project:
 
 1. Give your project a name.
 
