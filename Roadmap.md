@@ -8,12 +8,12 @@
 * Hunter can choose a specific stash to hunt. Nearby stashes are still visible on the map, but the stash the hunter has chosen to hunt will stand out.
 * Stasher can delete the stashes they have created. The deleted stash will not be removed from the statistics of other players.
 * Players can create a user account to StashHunters app. Players can see the stashes they have created and found in their profile.
-* The stashes must be located at a minimum distance of 100 meters (109.4 yards) apart.
+* The stashes must be located at a minimum distance of 100 meters (328 feet) apart.
 
 ### Release 1.0: Images, stash areas in the shape of a circle, and basic editing
 
 * It is possible for the stasher to take pictures on their mobile device via the app and attach them to the stash they have created.
-* When the stasher creates a new stash, the app will create a round stash area with a diameter of 100 meters (109.4 yards) around the stash. The stash can be located anywhere within the stash area. 
+* When the stasher creates a new stash, the app will create a round stash area with a diameter of 100 meters (328 feet) around the stash. The stash can be located anywhere within the stash area. 
 * The map will replace the exact locations of the stashes with the stash areas. The hunter can now choose an area to hunt. By clicking the stash area, the hunter will be able to see the image set as a clue to the stash.
 * Stashers can edit the basic features of their stash (change the name and the description of the stash).
 
@@ -30,7 +30,7 @@
 Hunter can request more clues from the app:
 * Point the hunter to the right direction?
 * Show a bigger portion of the image of the stash
-* Give a distance in meters / yards?
+* Give a distance in meters / feet?
 
 Stasher can add a type and some attributes to their stash, which can act as clues to the hunters:
 * Type of the stash: statue, landmark, scenery, attraction, object, building etc.
@@ -76,7 +76,7 @@ Hunters have to take a picture of the stash when they think they have found it. 
 * Etsijä voi valita pisteen, johon keskittyy/lukittautuu. Muut piilot näkyvät edelleen kartalla, mutta piste, johon on lukittauduttu, erottuu joukosta.
 * Piilottaja voi poistaa piilonsa kartalta. Poiston voi tehdä missä vain. Piilo ei poistu sen löytäneiden etsijöiden saavutuksista.
 * Sovelluksessa on käyttäjäprofiilit, joihin kirjataan piilottajan tekemät piilot ja etsijän löytämät piilot. 
-* Piilojen täytyy olla vähintään 30 metrin etäisyydellä toisistaan. Sovellus valvoo, ettei pisteitä aseteta liian lähekkäin. 
+* Piilojen täytyy olla vähintään 100 metrin etäisyydellä toisistaan. Sovellus valvoo, ettei pisteitä aseteta liian lähekkäin. 
 
 
 ### Versio 1.0: kuvat, ympyränmalliset piiloalueet ja piilon editointi
