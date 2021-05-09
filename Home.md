@@ -5,6 +5,8 @@ We have collected information to this wiki about the technologies and libraries 
 
 
 You will find our future visions for StashHunters on our [Roadmap](https://github.com/Myyyra/StashHunters/wiki/Roadmap).
+If you are interested in developing StashHunters further, please refer to the [Game Rules](https://github.com/Myyyra/StashHunters/wiki/GameRules) also.
+***
 
 ## License
 
