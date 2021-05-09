@@ -45,8 +45,8 @@ The created stashes naturally need to be stored in the database. Stashes need se
             "circleLong": "24.9611542"
         },
         "id": {
-            "title": "Moderni museo",
-            "description": "Iso ja valkoinen rakennus.",
+            "title": "Suomen korkein lipputanko",
+            "description": "Helppo piilo, näkyy kauas",
             "latitude": "60.101923",
             "longitude": "24.564013",
             "owner": "PaavoPesusieni",
