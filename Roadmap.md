@@ -1,4 +1,4 @@
-## Here is our Roadmap towards StashHunters! (in Finnish below)
+## Here is our Roadmap in developing StashHunters! (in Finnish below)
 
 ### MVP:
 
@@ -10,7 +10,7 @@
 * Players can create a user account to StashHunters app. Players can see the stashes they have created and found in their profile.
 * The stashes must be located at a minimum distance of 100 meters (328 feet) apart.
 
-### Release 1.0: Images, stash areas in the shape of a circle, and basic editing
+### CURRENT Release 1.0: Images, stash areas in the shape of a circle, and basic editing
 
 * It is possible for the stasher to take pictures on their mobile device via the app and attach them to the stash they have created.
 * When the stasher creates a new stash, the app will create a round stash area with a diameter of 100 meters (328 feet) around the stash. The stash can be located anywhere within the stash area. 
