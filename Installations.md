@@ -19,7 +19,7 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 
 7. Now, your Firebase is set up! Remember to adjust the database and storage safety rules according to your needs. Check the official documentation: https://firebase.google.com/docs/database/security
 
-Next:
+**Next:**
 
 8.  Fork the StashHunters project to your computer.
 
