@@ -12,7 +12,7 @@ Please also familiarize yourself with the [Game Rules](https://github.com/Myyyra
 
 ## Screenshots from StashHunters
 
-![login page]<img src="https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/login.png" width="200">
+![login page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/login.png)
 ![Map screen](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/mapscreen.png)
 ![List of nearby stashes](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/stashlist.png)
 ![Form for creating a new stash](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/createnewstash.png)
