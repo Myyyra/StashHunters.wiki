@@ -4,7 +4,7 @@ We decided to use Firebase Realtime Database to store the data of stashes and us
 
 The created stashes naturally need to be stored in the database. Stashes need several attributes so that the map and the statistics will operate correctly. We also need to store data of the created user accounts. Firebase Authentication will store automatically all the data required for user authentication, but in order to keep score of the hidden and found stashes, we also need to store some user information to the database. From the table below you can see all the attributes needed for stashes and users.
 
-#### Stashes:
+### Stashes:
 
 | Key | Value description and purpose |
 | --- | --- |
@@ -19,7 +19,7 @@ The created stashes naturally need to be stored in the database. Stashes need se
 | circleLat and circleLong | Coordinates so that the search area can be randomly generated to the map. |
 
 
-#### Users:
+### Users:
 
 | Key | Value description and purpose |
 | --- | --- |
