@@ -23,8 +23,8 @@ The created stashes naturally need to be stored in the database. Stashes need se
 
 | Key | Value description and purpose |
 | --- | --- |
-| username |  |
-| foundStashes |  |
+| username | When a player signs up for StashHunters, they need to choose a unique username that will be displayed on their profile page and in different statistics. |
+| foundStashes | List of stashes the authenticated user has found. Can be used for different statistics. The stashes will remain unchanged in this list, even if the owner of the stash archives stashes that other players have found. |
 
 
 #### An example of the data structure in the database:
