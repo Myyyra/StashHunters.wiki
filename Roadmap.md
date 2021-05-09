@@ -1,7 +1,7 @@
 ## Here is our Roadmap in developing StashHunters! (in Finnish below)
 
 ### MVP:
-> Released on April 19, 2021
+> Released on April 19th, 2021
 
 * Stasher can add a location of a new stash to the map in the application. The stash must have a name and a description. The stasher must be at the location of the stash to create the stash.
 * Hunter can find a stash. The app will be able to confirm that the hunter has found the stash.
