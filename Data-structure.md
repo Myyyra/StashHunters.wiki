@@ -43,6 +43,19 @@ The created stashes naturally need to be stored in the database. Stashes need se
             "disabled": "false",
             "circleLat": "60.2847841",
             "circleLong": "24.9611542"
+        },
+        "id": {
+            "title": "Moderni museo",
+            "description": "Iso ja valkoinen rakennus.",
+            "latitude": "60.101923",
+            "longitude": "24.564013",
+            "owner": "PaavoPesusieni",
+            "key": "<stash_id>",
+            "photoURL": "<storage_location_in_database>",
+            "created": "Sat April 10 2021 13:15:00 GMT+0300 (EEST)",
+            "disabled": "true",
+            "circleLat": "60.131544",
+            "circleLong": "24.596565"
         }
     },
     "users": {
