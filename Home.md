@@ -10,6 +10,15 @@ If you are interested in developing the game further, check out how you can [con
 Please also familiarize yourself with the [Game Rules](https://github.com/Myyyra/StashHunters/wiki/Game-rules) that are enforced currently and in the near future.
 ***
 
+## Screenshots from StashHunters
+
+![login page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/login.png)
+![Map screen](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/mapscreen.png)
+![List of nearby stashes](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/stashlist.png)
+![Form for creating a new stash](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/createnewstash.png)
+![Info page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/infopage.png)
+***
+
 ## License
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
