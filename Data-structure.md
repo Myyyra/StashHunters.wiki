@@ -1,4 +1,4 @@
-We decided to use Firebase Realtime Database to store the data of stashes and users. Realtime database is a cloud-hosted NoSQL database. Data is stored as JSON and synchronized in realtime to every connected client, so you will automatically receive updates with the newest data. Check Firebase's own documentation of the Realtime database for further information: https://firebase.google.com/docs/database.
+We decided to use Firebase Realtime Database to store the data of stashes and users. Realtime database is a cloud-hosted NoSQL database. Data is stored as JSON and synchronized in realtime to every connected client, so you will automatically receive updates with the newest data. Check Firebase's own documentation of the [Realtime database](https://firebase.google.com/docs/database) for further information. Stash images are stored in [Firebase Storage](https://firebase.google.com/docs/storage).
 
 ### Data to be stored
 
