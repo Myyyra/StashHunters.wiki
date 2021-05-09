@@ -16,6 +16,7 @@ Please also familiarize yourself with the [Game Rules](https://github.com/Myyyra
 <img src="https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/mapscreen.png" width="250">
 <img src="https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/stashlist.png" width="250">
 <img src="https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/createnewstash.png" width="250">
+<img src="https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/stashcard.png" width="250">
 <img src="https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/infopage.png" width="250">
 ***
 
