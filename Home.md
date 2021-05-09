@@ -15,7 +15,6 @@ Please also familiarize yourself with the [Game Rules](https://github.com/Myyyra
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/Myyyra/StashHunters">
     <img src="App/assets/Readme_title.png" alt="Header">
   </a>
 
