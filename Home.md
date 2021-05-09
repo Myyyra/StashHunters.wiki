@@ -3,7 +3,7 @@
 We have collected information to this wiki about the technologies and libraries used in developing StashHunters, as well as some helpful advice for any future developers of the game. 
 ***
 
-You will find our future visions for StashHunters on our [Roadmap](https://github.com/Myyyra/StashHunters/wiki/Roadmap).
+You will find our future visions for StashHunters from our [Roadmap](https://github.com/Myyyra/StashHunters/wiki/Roadmap).
 
 If you are interested in developing the game further, check out how you can [contribute to StashHunters](https://github.com/Myyyra/StashHunters/wiki/Contributing). Please also refer to the [installations](https://github.com/Myyyra/StashHunters/wiki/Installations), [technologies and libraries](https://github.com/Myyyra/StashHunters/wiki/Technologies-and-libraries), and the [data structure](https://github.com/Myyyra/StashHunters/wiki/Data-structure) in the database of StashHunters to get started with programming.
 
