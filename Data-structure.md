@@ -1,6 +1,6 @@
 We decided to use Firebase Realtime Database to store the data of stashes and users. Realtime database is a cloud-hosted NoSQL database. Data is stored as JSON and synchronized in realtime to every connected client, so you will automatically receive updates with the newest data. Check Firebase's own documentation of the Realtime database for further information: https://firebase.google.com/docs/database.
 
-#### Data to be stored
+### Data to be stored
 
 The created stashes naturally need to be stored in the database. Stashes need several attributes so that the map and the statistics will operate correctly. We also need to store data of the created user accounts. Firebase Authentication will store automatically all the data required for user authentication, but in order to keep score of the hidden and found stashes, we also need to store some user information to the database. From the table below you can see all the attributes needed for stashes and users.
 
@@ -27,7 +27,7 @@ The created stashes naturally need to be stored in the database. Stashes need se
 | foundStashes | List of stashes the authenticated user has found. Can be used for different statistics. The stashes will remain unchanged in this list, even if the owner of the stash archives stashes that other players have found. |
 
 
-#### An example of the data structure in the database:
+### An example of the data structure in the database:
 
 ```{
     "stashes": {
