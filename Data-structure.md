@@ -19,7 +19,7 @@ The created stashes naturally need to be stored in the database. Stashes need se
 | circleLat and circleLong | Coordinates so that the search area can be randomly generated to the map. |
 
 
-#### Users (will be updated soon):
+#### Users:
 
 | Key | Value description and purpose |
 | --- | --- |
