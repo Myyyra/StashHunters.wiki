@@ -12,6 +12,15 @@ Please also familiarize yourself with the [Game Rules](https://github.com/Myyyra
 
 ## Screenshots from StashHunters
 
+<!-- PROJECT LOGO -->
+<br />
+<p align="center">
+  <a href="https://github.com/Myyyra/StashHunters">
+    <img src="App/assets/Readme_title.png" alt="Header">
+  </a>
+
+</p>
+
 ![login page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/login.png)
 ![Map screen](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/mapscreen.png)
 ![List of nearby stashes](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/stashlist.png)
