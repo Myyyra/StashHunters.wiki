@@ -12,11 +12,11 @@ Please also familiarize yourself with the [Game Rules](https://github.com/Myyyra
 
 ## Screenshots from StashHunters
 
-![login page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/login.png)
-![Map screen](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/mapscreen.png)
-![List of nearby stashes](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/stashlist.png)
-![Form for creating a new stash](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/createnewstash.png)
-![Info page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/infopage.png)
+![login page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/login.png){:height="50%" width="50%"}
+![Map screen](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/mapscreen.png){:height="50%" width="50%"}
+![List of nearby stashes](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/stashlist.png){:height="50%" width="50%"}
+![Form for creating a new stash](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/createnewstash.png){:height="50%" width="50%"}
+![Info page](https://github.com/Myyyra/StashHunters/blob/master/App/wiki_assets/infopage.png){:height="50%" width="50%"}
 ***
 
 ## License
