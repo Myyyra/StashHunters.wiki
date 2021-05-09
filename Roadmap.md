@@ -1,7 +1,7 @@
 ## Here is our Roadmap in developing StashHunters! (in Finnish below)
 
 ### MVP:
-#### Released on April 19, 2021
+> Released on April 19, 2021
 
 * Stasher can add a location of a new stash to the map in the application. The stash must have a name and a description. The stasher must be at the location of the stash to create the stash.
 * Hunter can find a stash. The app will be able to confirm that the hunter has found the stash.
@@ -12,7 +12,7 @@
 * The stashes must be located at a minimum distance of 100 meters (328 feet) apart.
 
 ### Release 1.0: Images, stash areas in the shape of a circle, and basic editing
-#### Released on May 8th, 2021
+> Released on May 8th, 2021
 
 * It is possible for the stasher to take pictures on their mobile device via the app and attach them to the stash they have created.
 * When the stasher creates a new stash, the app will create a round stash area with a diameter of 100 meters (328 feet) around the stash. The stash can be located anywhere within the stash area. 
