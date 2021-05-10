@@ -25,7 +25,7 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 ```git clone https://github.com/Myyyra/StashHunters.git```
 
 9. Navigate to the App-folder:
-```cd /App/```
+```cd .\App\```
 
 10.  Install project dependencies with 'yarn install'.
 
