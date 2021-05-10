@@ -5,3 +5,7 @@
 3. Commit your Changes (git commit -m 'My new and improved feature')
 4. Push to the remote origin (git push origin YourFeature)
 5. Open a Pull Request
+
+#### Current issues and feedback from players
+
+We have listed known problems and general feedback from players [here](https://github.com/Myyyra/StashHunters/projects/8). We encourage developers to prioritize fixing existing bugs over adding new features, but of course all contributions are appreciated.
