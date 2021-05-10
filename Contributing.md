@@ -1,4 +1,4 @@
-#### If you feel inspired by this project and wish to contribute, here's how to do it:
+### If you feel inspired by this project and wish to contribute, here's how to do it:
 
 1. Follow the Installations page's steps
 2. Create your Feature Branch (git checkout -b YourFeature)
@@ -6,6 +6,6 @@
 4. Push to the remote origin (git push origin YourFeature)
 5. Open a Pull Request
 
-#### Current issues and feedback from players
+### Current issues and feedback from players
 
 We have listed known problems and general feedback from players [here](https://github.com/Myyyra/StashHunters/projects/8). We encourage developers to prioritize fixing existing bugs over adding new features, but of course all contributions are appreciated.
