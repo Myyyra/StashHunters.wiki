@@ -5,7 +5,7 @@
 
 #### 2. Clone this project:
 
-```git clone https://github.com/Myyyra/StashHunters.wiki.git```
+```git clone https://github.com/Myyyra/StashHunters.git```
 
 #### 3. Create your Feature Branch:
 
