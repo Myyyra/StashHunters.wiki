@@ -21,11 +21,15 @@ To get started, you should create a Firebase Realtime Database (https://firebase
 
 **Next:**
 
-8.  Fork the StashHunters project to your computer.
+8.  Fork the StashHunters project to your computer:
+```git clone https://github.com/Myyyra/StashHunters.git```
 
-9.  Install project dependencies with 'yarn install'.
+9. Navigate to the App-folder:
+```cd /App/```
 
-10. Create .env- file to the App/- root. It should have this information:
+10.  Install project dependencies with 'yarn install'.
+
+11. Create .env- file to the App/- root. It should have this information:
 
 ```API_KEY="YOUR_API_KEY_HERE"
 AUTH_DOMAIN="YOUR_AUTH_DOMAIN_HERE"
@@ -36,5 +40,5 @@ MESSAGE_SENDER_ID="YOUR_MESSAGE_SENDER_ID_HERE"
 APP_ID="YOUR_APP_ID_HERE"
 ```
 
-11.  Now, your version of StashHunters- app should have a connection to your database and storage.
-Happy coding! :)
+12.  Now, your version of StashHunters- app should have a connection to your database and storage.
+**Happy coding! :)**
