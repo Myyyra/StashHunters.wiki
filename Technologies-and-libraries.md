@@ -20,7 +20,7 @@
 | [React](https://reactjs.org/) | Used for building user interface |
 | [ReactDOM](https://reactjs.org/docs/react-dom.html) |  |
 | [React Native](https://reactnative.dev/) | Used for making mobile application  |
-| [React Native Dotenv](https://www.npmjs.com/package/react-native-dotenv) | Used for storing confidential information |
+| [React Native Dotenv](https://www.npmjs.com/package/react-native-dotenv) | Used for storing confidential information about database configuration |
 | [React Native Gesture Handler](https://docs.swmansion.com/react-native-gesture-handler/docs/) |  |
 | [React Native Maps](https://github.com/react-native-maps/react-native-maps) | Used for map-related things such as creating markers and circles |
 | [React Native Reanimated](https://github.com/software-mansion/react-native-reanimated) |  |
